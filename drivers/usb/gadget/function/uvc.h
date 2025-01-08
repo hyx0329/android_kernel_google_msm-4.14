@@ -75,7 +75,7 @@ extern unsigned int uvc_gadget_trace_param;
 
 #define UVCG_REQUEST_HEADER_LEN			12
 
-#define UVCG_REQ_MAX_INT_COUNT			16
+#define UVCG_REQ_MAX_INT_COUNT			16U
 #define UVCG_REQ_MAX_ZERO_COUNT			(2 * UVCG_REQ_MAX_INT_COUNT)
 
 /* ------------------------------------------------------------------------
